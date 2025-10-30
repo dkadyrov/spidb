@@ -1,4 +1,3 @@
-# %%
 from sonicdb import models, sonic
 from sqlalchemy import Column, DateTime, Float, ForeignKey, Integer, String
 from sqlalchemy.orm import relationship
@@ -55,9 +54,6 @@ class Record(models.Record):
 
     external_spl = Column(Float)  # SPL dBA
     result = Column(String)  # e.g. "detected", "not_detected"
-
-    # TODO add detection function
-    # TODO add figure generation functions (spectrogram, waveform, detection display)
 
     __mapper_args__ = {
         "polymorphic_identity": "spidb_record",
