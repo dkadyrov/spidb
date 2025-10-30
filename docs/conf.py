@@ -6,7 +6,6 @@ copyright = "2024, Daniel Kadyrov"
 extensions = [
     "sphinx.ext.autodoc",
     "sphinx.ext.napoleon",
-    "sphinx_click",
     "myst_parser",
     "sphinx.ext.intersphinx",
     "sphinx_copybutton",

@@ -59,6 +59,14 @@ dependencies = [
     "sonicdb @ git+https://github.com/dkadyrov/sonicdb",
 ]
 
+[project.optional-dependencies]
+cli = [
+    "kaggle",
+]
+
+[project.scripts]
+spidb = "spidb.cli:main"
+
 [project.urls]
 Documentation = "spidb.readthedocs.io"
 Issues = "https://github.com/dkadyrov/spidb/issues"
